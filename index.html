@@ -4,9 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Sano Sathi — Volunteer in Nepal</title>
-<meta name="description" content="Sano Sathi connects students in Nepal who want to volunteer with NGOs who need real hands.">
+<meta name="description" content="Sano Sathi connects volunteers with NGOs and clubs who need real hands.">
 <meta property="og:title" content="Sano Sathi — Volunteer in Nepal">
-<meta property="og:description" content="Connecting students who want to volunteer with NGOs who need real hands. Free to join.">
+<meta property="og:description" content="Connecting volunteers with NGOs and clubs who need real hands. Free to join.">
 <meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -52,25 +52,16 @@
   a { color: inherit; }
   button { font-family: inherit; cursor: pointer; }
 
-  /* ---------- Ridgeline divider (signature element) ---------- */
-  .ridge {
-    width: 100%;
-    height: 22px;
-    display: block;
-  }
+  .ridge { width: 100%; height: 22px; display: block; }
   .ridge svg { width: 100%; height: 100%; display: block; }
 
-  .ridge-bar {
-    height: 5px;
-    display: flex;
-  }
+  .ridge-bar { height: 5px; display: flex; }
   .ridge-bar span { flex: 1; }
   .ridge-bar span:nth-child(1) { background: var(--sky); }
   .ridge-bar span:nth-child(2) { background: var(--marigold); }
   .ridge-bar span:nth-child(3) { background: var(--chili); }
   .ridge-bar span:nth-child(4) { background: var(--leaf); }
 
-  /* ---------- Layout shell ---------- */
   .wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
 
   nav {
@@ -80,85 +71,52 @@
     padding: 22px 0 18px;
   }
   .logo {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    font-size: 22px;
-    cursor: pointer;
-    background: none;
-    border: 0;
-    padding: 0;
-    color: inherit;
+    display: flex; align-items: center; gap: 10px;
+    font-size: 22px; cursor: pointer;
+    background: none; border: 0; padding: 0; color: inherit;
   }
   .logo .dot {
-    width: 14px; height: 14px;
-    border-radius: 50%;
+    width: 14px; height: 14px; border-radius: 50%;
     background: var(--marigold);
     box-shadow: 8px 0 0 var(--sky), 16px 0 0 var(--chili);
     margin-right: 14px;
   }
   .logo span { font-family: 'Baloo 2'; font-weight: 800; }
-  .nav-tag {
-    font-size: 12px;
-    color: var(--ink);
-    opacity: 0.55;
-    display: none;
-  }
+  .nav-tag { font-size: 12px; color: var(--ink); opacity: 0.55; display: none; }
   @media (min-width: 640px) { .nav-tag { display: block; } }
 
-  /* ---------- Views ---------- */
   .view { display: none; animation: fadeIn 0.4s ease; }
   .view.active { display: block; }
   @keyframes fadeIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
 
-  /* ---------- Hero ---------- */
-  .hero {
-    padding: 56px 0 40px;
-    text-align: center;
-  }
+  .hero { padding: 56px 0 40px; text-align: center; }
   .eyebrow {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    background: var(--white);
-    border: 1px solid var(--line);
-    padding: 7px 14px;
-    border-radius: 100px;
-    font-size: 13px;
-    font-weight: 500;
-    margin-bottom: 22px;
-    box-shadow: 0 2px 0 var(--shadow);
+    display: inline-flex; align-items: center; gap: 8px;
+    background: var(--white); border: 1px solid var(--line);
+    padding: 7px 14px; border-radius: 100px; font-size: 13px; font-weight: 500;
+    margin-bottom: 22px; box-shadow: 0 2px 0 var(--shadow);
   }
   .eyebrow .flag { width: 8px; height: 8px; border-radius: 2px; background: var(--chili); transform: rotate(45deg); }
 
-  .hero h1 {
-    font-size: clamp(36px, 6vw, 62px);
-    letter-spacing: -0.01em;
-  }
+  .hero h1 { font-size: clamp(34px, 5.4vw, 58px); letter-spacing: -0.01em; }
   .hero h1 .accent { color: var(--marigold-dark); position: relative; }
   .hero h1 .accent2 { color: var(--sky-dark); }
 
   .hero p.lede {
-    max-width: 560px;
-    margin: 20px auto 0;
-    font-size: 17px;
-    line-height: 1.6;
-    color: rgba(27,27,58,0.72);
+    max-width: 560px; margin: 20px auto 0;
+    font-size: 17px; line-height: 1.6; color: rgba(27,27,58,0.72);
   }
 
-  /* ---------- Choice cards ---------- */
   .choice-row {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 20px;
+    display: grid; grid-template-columns: 1fr; gap: 18px;
     margin: 44px 0 20px;
   }
-  @media (min-width: 720px) { .choice-row { grid-template-columns: 1fr 1fr; } }
+  @media (min-width: 720px) { .choice-row { grid-template-columns: 1fr 1fr 1fr; } }
 
   .card {
     position: relative;
     border-radius: 26px;
-    padding: 34px 28px 30px;
+    padding: 30px 24px 26px;
     text-align: left;
     border: 2px solid var(--ink);
     cursor: pointer;
@@ -175,110 +133,82 @@
 
   .card.student { background: var(--leaf); }
   .card.ngo { background: var(--marigold); }
+  .card.club { background: var(--sky); }
 
   .card .icon {
-    width: 54px; height: 54px;
-    border-radius: 16px;
+    width: 50px; height: 50px; border-radius: 15px;
     background: rgba(255,255,255,0.35);
     display: flex; align-items: center; justify-content: center;
-    margin-bottom: 18px;
-    font-size: 26px;
+    margin-bottom: 16px; font-size: 24px;
   }
-  .card h3 { font-size: 25px; margin-bottom: 8px; color: var(--ink); }
-  .card p { margin: 0; font-size: 14.5px; line-height: 1.55; color: rgba(27,27,58,0.8); }
+  .card h3 { font-size: 22px; margin-bottom: 8px; color: var(--ink); }
+  .card p { margin: 0; font-size: 14px; line-height: 1.55; color: rgba(27,27,58,0.8); }
   .card .go {
-    margin-top: 18px;
-    display: inline-flex; align-items: center; gap: 6px;
-    font-weight: 600; font-size: 14px;
-    color: var(--ink);
+    margin-top: 16px; display: inline-flex; align-items: center; gap: 6px;
+    font-weight: 600; font-size: 13.5px; color: var(--ink);
   }
   .card .go svg { transition: transform 0.18s ease; }
   .card:hover .go svg { transform: translateX(4px); }
 
-  /* decorative corner blob */
   .card::after {
-    content: '';
-    position: absolute;
-    right: -30px; bottom: -30px;
-    width: 110px; height: 110px;
-    border-radius: 50%;
+    content: ''; position: absolute; right: -30px; bottom: -30px;
+    width: 100px; height: 100px; border-radius: 50%;
     background: rgba(255,255,255,0.25);
   }
 
   .trust-row {
     display: flex; flex-wrap: wrap; gap: 28px; justify-content: center;
-    margin-top: 46px; padding-top: 34px; border-top: 1px solid var(--line);
+    margin-top: 40px; padding-top: 30px; border-top: 1px solid var(--line);
     font-size: 13px; color: rgba(27,27,58,0.55);
   }
   .trust-row b { color: var(--ink); font-family: 'Baloo 2'; font-size: 18px; display: block; }
+
+  .hours-link-row { text-align: center; margin-top: 26px; }
+  .hours-link {
+    display: inline-flex; align-items: center; gap: 6px;
+    background: var(--white); border: 2px solid var(--ink);
+    padding: 9px 18px; border-radius: 100px;
+    font-size: 13.5px; font-weight: 600;
+    box-shadow: 3px 3px 0 var(--ink);
+  }
+  .hours-link:hover { transform: translate(-2px,-2px); }
 
   footer.landing-footer {
     text-align: center; padding: 40px 0 60px; font-size: 13px; color: rgba(27,27,58,0.45);
     line-height: 1.7;
   }
 
-  /* ---------- Form pages ---------- */
-  .form-header {
-    padding: 34px 0 10px;
-    display: flex; align-items: center; gap: 14px;
-  }
+  .form-header { padding: 34px 0 10px; display: flex; align-items: center; gap: 14px; }
   .back-btn {
-    background: var(--white);
-    border: 2px solid var(--ink);
-    border-radius: 100px;
-    width: 40px; height: 40px;
-    display: flex; align-items: center; justify-content: center;
-    box-shadow: 3px 3px 0 var(--ink);
-    flex-shrink: 0;
-    transition: transform 0.15s ease;
+    background: var(--white); border: 2px solid var(--ink); border-radius: 100px;
+    width: 40px; height: 40px; display: flex; align-items: center; justify-content: center;
+    box-shadow: 3px 3px 0 var(--ink); flex-shrink: 0; transition: transform 0.15s ease;
   }
   .back-btn:hover { transform: translate(-2px,-2px); }
   .back-btn:active { transform: translate(0,0); box-shadow: 1px 1px 0 var(--ink); }
 
   .form-header .tag {
-    font-size: 13px;
-    font-weight: 600;
-    padding: 5px 12px;
-    border-radius: 100px;
-    color: var(--white);
+    font-size: 13px; font-weight: 600; padding: 5px 12px; border-radius: 100px; color: var(--white);
   }
   .tag.student-tag { background: var(--leaf-dark); }
   .tag.ngo-tag { background: var(--marigold-dark); }
+  .tag.club-tag { background: var(--sky-dark); }
 
-  .form-shell {
-    max-width: 620px;
-    margin: 0 auto;
-    padding: 18px 0 80px;
-  }
-  .form-shell h2 { font-size: 30px; margin-bottom: 8px; }
+  .form-shell { max-width: 620px; margin: 0 auto; padding: 18px 0 80px; }
+  .form-shell h2 { font-size: 28px; margin-bottom: 8px; }
   .form-shell > p.sub { color: rgba(27,27,58,0.65); font-size: 15px; margin: 0 0 30px; line-height: 1.5; }
 
-  .field {
-    margin-bottom: 22px;
-  }
-  .field label {
-    display: block;
-    font-weight: 600;
-    font-size: 14.5px;
-    margin-bottom: 8px;
-  }
+  .field { margin-bottom: 22px; }
+  .field label { display: block; font-weight: 600; font-size: 14.5px; margin-bottom: 8px; }
   .field .hint { font-weight: 400; font-size: 12.5px; color: rgba(27,27,58,0.5); margin-left: 6px; }
 
   input[type="text"], input[type="email"], input[type="tel"], input[type="url"], input[type="number"], input[type="date"], select, textarea {
-    width: 100%;
-    padding: 13px 15px;
-    border-radius: 14px;
-    border: 2px solid var(--line);
-    background: var(--white);
-    font-family: 'Poppins', sans-serif;
-    font-size: 14.5px;
-    color: var(--ink);
+    width: 100%; padding: 13px 15px; border-radius: 14px;
+    border: 2px solid var(--line); background: var(--white);
+    font-family: 'Poppins', sans-serif; font-size: 14.5px; color: var(--ink);
     transition: border-color 0.15s ease;
   }
-  input:focus, select:focus, textarea:focus {
-    outline: none;
-    border-color: var(--ink);
-  }
+  input:focus, select:focus, textarea:focus { outline: none; border-color: var(--ink); }
   textarea { resize: vertical; min-height: 90px; }
 
   .two-col { display: grid; grid-template-columns: 1fr; gap: 16px; }
@@ -286,97 +216,64 @@
 
   .chip-group { display: flex; flex-wrap: wrap; gap: 10px; }
   .chip {
-    position: relative;
-    border: 2px solid var(--line);
-    background: var(--white);
-    padding: 9px 15px;
-    border-radius: 100px;
-    font-size: 13.5px;
-    font-weight: 500;
-    user-select: none;
-    cursor: pointer;
-    transition: all 0.15s ease;
+    position: relative; border: 2px solid var(--line); background: var(--white);
+    padding: 9px 15px; border-radius: 100px; font-size: 13.5px; font-weight: 500;
+    user-select: none; cursor: pointer; transition: all 0.15s ease;
   }
-  .chip input {
-    position: absolute;
-    opacity: 0;
-    width: 1px; height: 1px;
-    margin: 0;
-  }
+  .chip input { position: absolute; opacity: 0; width: 1px; height: 1px; margin: 0; }
   .chip:focus-within { border-color: var(--ink); }
   .chip.checked-student { border-color: var(--leaf-dark); background: rgba(76,185,99,0.16); }
   .chip.checked-ngo { border-color: var(--marigold-dark); background: rgba(255,159,28,0.18); }
+  .chip.checked-club { border-color: var(--sky-dark); background: rgba(46,196,182,0.16); }
 
-  /* ---------- Privacy note ---------- */
   .privacy-note {
-    background: var(--white);
-    border: 1px solid var(--line);
-    border-radius: 16px;
-    padding: 16px 18px;
-    font-size: 12.5px;
-    line-height: 1.65;
-    color: rgba(27,27,58,0.65);
-    margin-bottom: 20px;
+    background: var(--white); border: 1px solid var(--line); border-radius: 16px;
+    padding: 16px 18px; font-size: 12.5px; line-height: 1.65;
+    color: rgba(27,27,58,0.65); margin-bottom: 20px;
   }
   .privacy-note b { color: var(--ink); font-weight: 600; }
 
   .submit-btn {
-    width: 100%;
-    border: 2px solid var(--ink);
-    background: var(--ink);
-    color: var(--cream);
-    padding: 16px;
-    border-radius: 100px;
-    font-size: 16px;
-    font-weight: 600;
-    font-family: 'Baloo 2';
-    box-shadow: 5px 5px 0 var(--marigold);
-    transition: transform 0.15s ease, box-shadow 0.15s ease;
-    margin-top: 8px;
+    width: 100%; border: 2px solid var(--ink); background: var(--ink); color: var(--cream);
+    padding: 16px; border-radius: 100px; font-size: 16px; font-weight: 600;
+    font-family: 'Baloo 2'; box-shadow: 5px 5px 0 var(--marigold);
+    transition: transform 0.15s ease, box-shadow 0.15s ease; margin-top: 8px;
   }
   .submit-btn.ngo-submit { box-shadow: 5px 5px 0 var(--sky); }
+  .submit-btn.club-submit { box-shadow: 5px 5px 0 var(--leaf); }
   .submit-btn:hover { transform: translate(-2px,-2px); }
   .submit-btn:active { transform: translate(0,0); box-shadow: 1px 1px 0 var(--marigold); }
   .submit-btn[disabled] { opacity: 0.6; cursor: wait; transform: none; }
 
-  .form-status {
-    margin-top: 14px;
-    font-size: 13.5px;
-    line-height: 1.55;
-    text-align: center;
-    min-height: 1px;
-  }
+  .form-status { margin-top: 14px; font-size: 13.5px; line-height: 1.55; text-align: center; min-height: 1px; }
   .form-status.error { color: var(--chili-dark); font-weight: 500; }
 
   .required-star { color: var(--chili-dark); }
 
-  /* ---------- Success screen ---------- */
-  .success {
-    text-align: center;
-    padding: 70px 0 90px;
-  }
+  .success { text-align: center; padding: 70px 0 90px; }
   .success .big-icon {
-    width: 88px; height: 88px;
-    border-radius: 50%;
-    background: var(--leaf);
-    border: 3px solid var(--ink);
-    display: flex; align-items: center; justify-content: center;
-    margin: 0 auto 26px;
-    font-size: 40px;
+    width: 88px; height: 88px; border-radius: 50%; background: var(--leaf);
+    border: 3px solid var(--ink); display: flex; align-items: center; justify-content: center;
+    margin: 0 auto 26px; font-size: 40px;
   }
   .success.ngo-success .big-icon { background: var(--marigold); }
+  .success.club-success .big-icon { background: var(--sky); }
   .success h2 { font-size: 28px; margin-bottom: 10px; }
   .success p { color: rgba(27,27,58,0.65); max-width: 420px; margin: 0 auto 30px; line-height: 1.6; }
   .link-btn {
-    display: inline-block;
-    background: var(--white);
-    border: 2px solid var(--ink);
-    padding: 12px 26px;
-    border-radius: 100px;
-    font-weight: 600;
-    box-shadow: 4px 4px 0 var(--ink);
-    cursor: pointer;
+    display: inline-block; background: var(--white); border: 2px solid var(--ink);
+    padding: 12px 26px; border-radius: 100px; font-weight: 600;
+    box-shadow: 4px 4px 0 var(--ink); cursor: pointer;
   }
+
+  .hours-box { text-align: center; padding: 20px 0 90px; }
+  .hours-box .field { max-width: 400px; margin: 0 auto 18px; text-align: left; }
+  .hours-box .submit-btn { max-width: 400px; margin-left: auto; margin-right: auto; }
+  .hours-result { margin-top: 30px; min-height: 20px; }
+  .hours-result .emoji { font-size: 48px; }
+  .hours-result h3 { font-size: 24px; margin: 10px 0 4px; }
+  .hours-result p { color: rgba(27,27,58,0.6); margin: 0; }
+  .hours-result .err { color: var(--chili-dark); font-weight: 500; font-size: 14px; }
 </style>
 </head>
 <body>
@@ -398,15 +295,15 @@
     <div class="hero">
       <div class="eyebrow"><span class="flag"></span> Built for Nepal, by Nepal</div>
       <h1>Find your place in <span class="accent">Nepal's</span> <span class="accent2">story</span>.</h1>
-      <p class="lede">Sano Sathi connects students who want to volunteer with NGOs who need real hands. Pick a side, fill a short form, and we'll take it from there.</p>
+      <p class="lede">Sano Sathi connects volunteers with NGOs and clubs who need real hands. Pick a side, fill a short form, and we'll take it from there.</p>
     </div>
 
     <div class="choice-row">
       <button class="card student" onclick="goTo('student-form')">
-        <div class="icon">🎓</div>
-        <h3>I'm a Student</h3>
-        <p>Tell us what causes you care about and where you're based. We'll match you with NGOs looking for people like you.</p>
-        <div class="go">Start as a volunteer
+        <div class="icon">🙋</div>
+        <h3>I'm a Volunteer</h3>
+        <p>Tell us what causes you care about and where you're based. We'll match you with NGOs and clubs looking for people like you.</p>
+        <div class="go">Start volunteering
           <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="#1B1B3A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </div>
       </button>
@@ -414,8 +311,17 @@
       <button class="card ngo" onclick="goTo('ngo-form')">
         <div class="icon">🤝</div>
         <h3>I'm an NGO</h3>
-        <p>Tell us about your work and the volunteers you need. We'll put you in front of students who are ready to show up.</p>
+        <p>Tell us about your work and the volunteers you need. We'll put you in front of people who are ready to show up.</p>
         <div class="go">List your NGO
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="#1B1B3A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+      </button>
+
+      <button class="card club" onclick="goTo('club-form')">
+        <div class="icon">🏫</div>
+        <h3>I'm a Club</h3>
+        <p>Tell us about your club and the kind of help you're looking for. We'll bring volunteers to your door.</p>
+        <div class="go">List your club
           <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="#1B1B3A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </div>
       </button>
@@ -426,20 +332,24 @@
       <div><b>5 min</b> to sign up</div>
       <div><b>Just started</b> — early sign-ups matched first</div>
     </div>
+
+    <div class="hours-link-row">
+      <button class="hours-link" onclick="goTo('check-hours')">⭐ Check my volunteer hours</button>
+    </div>
   </div>
 
-  <!-- ============ STUDENT FORM ============ -->
+  <!-- ============ STUDENT / VOLUNTEER FORM ============ -->
   <div class="view" id="view-student-form">
     <div class="form-header">
       <button class="back-btn" onclick="goTo('landing')" aria-label="Back to home">
         <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M13 8H3M3 8L7 4M3 8L7 12" stroke="#1B1B3A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
       </button>
-      <span class="tag student-tag">STUDENT SIGN-UP</span>
+      <span class="tag student-tag">VOLUNTEER SIGN-UP</span>
     </div>
 
     <div class="form-shell">
       <h2>Let's get you volunteering.</h2>
-      <p class="sub">Basic info first — we'll use this to match you with NGOs that fit what you care about and where you can actually go.</p>
+      <p class="sub">Basic info first — we'll use this to match you with NGOs and clubs that fit what you care about and where you can actually go.</p>
 
       <form id="studentForm" onsubmit="return handleSubmit(event, 'student')">
         <div class="two-col">
@@ -494,7 +404,7 @@
         </div>
 
         <div class="privacy-note">
-          <b>What happens to your details.</b> What you type here is saved to a private spreadsheet that only the Sano Sathi team can open. We use it for one thing: matching you with an NGO. We don't sell it, publish it, or pass it to anyone except the NGO you get matched with — and only once you've agreed to that match.
+          <b>What happens to your details.</b> What you type here is saved to a private spreadsheet that only the Sano Sathi team can open. We use it for one thing: matching you with an NGO or club. We don't sell it, publish it, or pass it to anyone except the group you get matched with — and only once you've agreed to that match.
           <br><br>
           <b>Under 18?</b> Please show this page to a parent or guardian and get their okay before you sign up.
           <br><br>
@@ -591,7 +501,7 @@
         </div>
 
         <div class="privacy-note">
-          <b>What happens to your details.</b> Your organisation's information is saved to a private spreadsheet that only the Sano Sathi team can open. We use it to describe your work to students and to introduce volunteers to you. Your contact person's email and phone are shared only with a student once a match is agreed — they are never posted publicly.
+          <b>What happens to your details.</b> Your organisation's information is saved to a private spreadsheet that only the Sano Sathi team can open. We use it to describe your work to volunteers and to introduce them to you. Your contact person's email and phone are shared only with a volunteer once a match is agreed — they are never posted publicly.
           <br><br>
           <b>Please note.</b> Some of our volunteers are under 18. If your work involves children or vulnerable people, tell us in the box above so we can match responsibly.
           <br><br>
@@ -604,12 +514,125 @@
     </div>
   </div>
 
+  <!-- ============ CLUB FORM ============ -->
+  <div class="view" id="view-club-form">
+    <div class="form-header">
+      <button class="back-btn" onclick="goTo('landing')" aria-label="Back to home">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M13 8H3M3 8L7 4M3 8L7 12" stroke="#1B1B3A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <span class="tag club-tag">CLUB SIGN-UP</span>
+    </div>
+
+    <div class="form-shell">
+      <h2>Let's get your club listed.</h2>
+      <p class="sub">Tell us who you are and what help you need for your events — we'll bring volunteers your way.</p>
+
+      <form id="clubForm" onsubmit="return handleSubmit(event, 'club')">
+        <div class="field">
+          <label for="c-name">Club name <span class="required-star">*</span></label>
+          <input id="c-name" name="clubName" type="text" required placeholder="e.g. Kathmandu Debate Club">
+        </div>
+
+        <div class="two-col">
+          <div class="field">
+            <label for="c-type">Club type <span class="required-star">*</span></label>
+            <select id="c-type" name="clubType" required>
+              <option value="">Select one</option>
+              <option>Sports</option>
+              <option>Arts &amp; Culture</option>
+              <option>Tech &amp; Coding</option>
+              <option>Debate &amp; Public Speaking</option>
+              <option>Environment</option>
+              <option>Community Service</option>
+              <option>Music &amp; Dance</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="c-district">District / City <span class="required-star">*</span></label>
+            <input id="c-district" name="district" type="text" required placeholder="e.g. Kathmandu">
+          </div>
+        </div>
+
+        <div class="two-col">
+          <div class="field">
+            <label for="c-contact">Contact person <span class="required-star">*</span></label>
+            <input id="c-contact" name="contact" type="text" required placeholder="e.g. Sagar Thapa">
+          </div>
+          <div class="field">
+            <label for="c-phone">Phone number <span class="required-star">*</span></label>
+            <input id="c-phone" name="phone" type="tel" required placeholder="98XXXXXXXX">
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="c-email">Email <span class="required-star">*</span></label>
+          <input id="c-email" name="email" type="email" required placeholder="club@email.com">
+        </div>
+
+        <div class="field">
+          <label>What kind of help do you need? <span class="hint">pick as many as apply</span></label>
+          <div class="chip-group" id="clubCauses"></div>
+        </div>
+
+        <div class="field">
+          <label for="c-count">How many volunteers are you looking for right now?</label>
+          <select id="c-count" name="headcount">
+            <option>1–5</option>
+            <option>6–15</option>
+            <option>16–30</option>
+            <option>30+</option>
+            <option>Not sure yet</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="c-about">Tell volunteers about your club <span class="required-star">*</span> <span class="hint">what you do, and what a volunteer would actually be doing</span></label>
+          <textarea id="c-about" name="about" required placeholder="e.g. We're a college debate club running weekly practice sessions and an annual inter-college tournament. Volunteers help with logistics, hosting, and social media during events."></textarea>
+        </div>
+
+        <div class="privacy-note">
+          <b>What happens to your details.</b> Your club's information is saved to a private spreadsheet that only the Sano Sathi team can open. We use it to describe your club to volunteers and to introduce them to you. Your contact person's email and phone are shared only with a volunteer once a match is agreed — they are never posted publicly.
+          <br><br>
+          Want your listing removed? Reply to any message we send you and we'll delete it.
+        </div>
+
+        <button type="submit" class="submit-btn club-submit">List my club 🏫</button>
+        <div class="form-status" role="status" aria-live="polite"></div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ============ CHECK MY HOURS ============ -->
+  <div class="view" id="view-check-hours">
+    <div class="form-header">
+      <button class="back-btn" onclick="goTo('landing')" aria-label="Back to home">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M13 8H3M3 8L7 4M3 8L7 12" stroke="#1B1B3A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <span class="tag student-tag">MY HOURS</span>
+    </div>
+
+    <div class="form-shell hours-box">
+      <h2>Check your volunteer hours</h2>
+      <p class="sub">Enter the email you signed up with. We update hours by hand after each event, so give it a few days after volunteering before checking.</p>
+
+      <div class="field">
+        <label for="hours-email">Your email</label>
+        <input id="hours-email" type="email" placeholder="you@email.com">
+      </div>
+
+      <button class="submit-btn" onclick="checkMyHours()">Check my hours 🔍</button>
+
+      <div class="hours-result" id="hoursResult"></div>
+    </div>
+  </div>
+
   <!-- ============ SUCCESS SCREENS ============ -->
   <div class="view" id="view-student-success">
     <div class="success">
       <div class="big-icon">🎉</div>
       <h2>You're on the list, sathi!</h2>
-      <p>We've got your details. As soon as an NGO near you matches what you're into, we'll reach out by email or phone. In the meantime, tell a friend — the more of us, the better.</p>
+      <p>We've got your details. As soon as an NGO or club near you matches what you're into, we'll reach out by email or phone. In the meantime, tell a friend — the more of us, the better.</p>
       <a class="link-btn" onclick="goTo('landing')">Back to home</a>
     </div>
   </div>
@@ -618,7 +641,16 @@
     <div class="success ngo-success">
       <div class="big-icon">✅</div>
       <h2>Your NGO is on the list.</h2>
-      <p>We've got your details. We'll review them and start showing your listing to students in your area. Keep an eye on your email — we'll introduce volunteers to you as they sign up.</p>
+      <p>We've got your details. We'll review them and start showing your listing to volunteers in your area. Keep an eye on your email — we'll introduce volunteers to you as they sign up.</p>
+      <a class="link-btn" onclick="goTo('landing')">Back to home</a>
+    </div>
+  </div>
+
+  <div class="view" id="view-club-success">
+    <div class="success club-success">
+      <div class="big-icon">🏫</div>
+      <h2>Your club is on the list.</h2>
+      <p>We've got your details. We'll review them and start showing your listing to volunteers in your area. Keep an eye on your email — we'll introduce volunteers to you as they sign up.</p>
       <a class="link-btn" onclick="goTo('landing')">Back to home</a>
     </div>
   </div>
@@ -628,7 +660,7 @@
 <div class="ridge-bar"><span></span><span></span><span></span><span></span></div>
 
 <footer class="landing-footer">
-  Sano Sathi — made with 🧡 for Nepal's volunteers and the NGOs they show up for.<br>
+  Sano Sathi — made with 🧡 for Nepal's volunteers and the NGOs and clubs they show up for.<br>
   We store sign-up details privately and use them only to make matches. Ask us any time and we'll delete yours.
 </footer>
 
@@ -636,22 +668,25 @@
   const BACKEND_URL = "https://script.google.com/macros/s/AKfycby1n5IoDit1zxdOrTm-uchujSOsdDHZApTlMnHz9u76N4H_NRNx8R59tHgI7wuqTeCe/exec";
 
   const CAUSES = ["Education", "Environment", "Health & Sanitation", "Animal Welfare", "Disaster Relief", "Women & Children", "Elderly Care"];
+  const CLUB_NEEDS = ["Event Volunteers", "Photography", "Content Writing", "Social Media", "Logistics", "Hosting / Anchoring", "Sponsorship Outreach"];
 
-  function buildChips(containerId, type) {
+  function buildChips(containerId, type, items) {
     const container = document.getElementById(containerId);
-    CAUSES.forEach(function (cause) {
+    (items || CAUSES).forEach(function (cause) {
       const label = document.createElement('label');
       label.className = 'chip';
       label.innerHTML = '<input type="checkbox" name="causes" value="' + cause + '"> ' + cause;
       const input = label.querySelector('input');
       input.addEventListener('change', function () {
-        label.classList.toggle(type === 'student' ? 'checked-student' : 'checked-ngo', input.checked);
+        const cls = type === 'student' ? 'checked-student' : (type === 'club' ? 'checked-club' : 'checked-ngo');
+        label.classList.toggle(cls, input.checked);
       });
       container.appendChild(label);
     });
   }
-  buildChips('studentCauses', 'student');
-  buildChips('ngoCauses', 'ngo');
+  buildChips('studentCauses', 'student', CAUSES);
+  buildChips('ngoCauses', 'ngo', CAUSES);
+  buildChips('clubCauses', 'club', CLUB_NEEDS);
 
   function drawRidge(id, seed) {
     const el = document.getElementById(id);
@@ -714,7 +749,7 @@
       if (!out.ok) throw new Error(out.error || 'Server said no');
       form.reset();
       form.querySelectorAll('.chip').forEach(function (c) {
-        c.classList.remove('checked-student', 'checked-ngo');
+        c.classList.remove('checked-student', 'checked-ngo', 'checked-club');
       });
       goTo(type + '-success');
     } catch (err) {
@@ -725,6 +760,37 @@
       btn.innerHTML = originalLabel;
     }
     return false;
+  }
+
+  async function checkMyHours() {
+    const emailInput = document.getElementById('hours-email');
+    const resultEl = document.getElementById('hoursResult');
+    const email = emailInput.value.trim();
+
+    if (!email) {
+      resultEl.innerHTML = '<p class="err">Please enter your email.</p>';
+      return;
+    }
+
+    resultEl.innerHTML = '<p>Checking…</p>';
+
+    try {
+      const url = BACKEND_URL + '?action=checkHours&email=' + encodeURIComponent(email);
+      const res = await fetch(url);
+      const out = await res.json();
+
+      if (!out.ok) {
+        resultEl.innerHTML = '<p class="err">' + (out.error || "We couldn't find that email.") + '</p>';
+        return;
+      }
+
+      resultEl.innerHTML =
+        '<div class="emoji">' + out.badge.emoji + '</div>' +
+        '<h3>' + out.hours + ' hours completed</h3>' +
+        '<p>' + out.badge.label + '</p>';
+    } catch (err) {
+      resultEl.innerHTML = '<p class="err">Could not check right now — try again in a moment.</p>';
+    }
   }
 </script>
 
